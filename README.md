@@ -72,6 +72,22 @@ To become an industry-ready AI/ML engineer by developing strong fundamentals, bu
 
 ---
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=divyanshsinghprabhakar&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshsinghprabhakar&layout=compact&theme=tokyonight)
+
+---
+
+## 🔥 Contribution Activity
+
+![GitHub Streak](https://streak-stats.demolab.com?user=divyanshsinghprabhakar&theme=tokyonight)
+
+
+
+---
+
 ## 🤝 Let's Connect
 
 I'm always interested in learning, collaborating, and exploring interesting technology projects.
